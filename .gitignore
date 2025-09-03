@@ -1,0 +1,41 @@
+cat > .gitignore <<'EOF'
+# --- dependencies & logs ---
+node_modules/
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- environment files (keep example) ---
+.env
+.env.*
+!.env.example
+server/.env
+client/.env
+
+# --- build output / caches ---
+dist/
+build/
+.cache/
+.tmp/
+coverage/
+
+# --- common framework outputs ---
+.next/
+.out/
+.vite/
+.svelte-kit/
+.nuxt/
+
+# --- editors / OS ---
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# --- hosts & deploy ---
+.vercel/
+.netlify/
+EOF
